@@ -101,24 +101,23 @@ Herramienta de gestión de proyectos: tablero, backlog, sprints, actividades, re
 <tr>
 <td width="50%" valign="top">
 
-### [ddd-app](https://github.com/Dxnxxl06/ddd-app)
+### [Ferreteria-app](https://github.com/Dxnxxl06/Ferreteria-app)
 
-Aplicación Spring Boot estructurada en capas `domain`, `application` e `infrastructure`, como ejercicio de Domain-Driven Design.
+API REST de alquiler de herramientas con roles, mora por retraso, pagos con control de saldo y pruebas de integración.
 
 ![Java](https://img.shields.io/badge/Java_17-0D1117?style=flat-square&logo=openjdk&logoColor=D97706)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=D97706)
-![Maven](https://img.shields.io/badge/Maven-0D1117?style=flat-square&logo=apachemaven&logoColor=D97706)
+![Spring Security](https://img.shields.io/badge/Spring_Security-0D1117?style=flat-square&logo=springsecurity&logoColor=D97706)
 
 </td>
 <td width="50%" valign="top">
 
 ### [Spring_Boot_Roles](https://github.com/Dxnxxl06/Spring_Boot_Roles)
 
-Gestión de usuarios y roles con vistas server-side y persistencia en PostgreSQL.
+Formulario y listado de usuarios con roles usando Spring MVC y Thymeleaf.
 
 ![Spring MVC](https://img.shields.io/badge/Spring_MVC-0D1117?style=flat-square&logo=spring&logoColor=D97706)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-0D1117?style=flat-square&logo=thymeleaf&logoColor=D97706)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=D97706)
 
 </td>
 </tr>
@@ -127,7 +126,7 @@ Gestión de usuarios y roles con vistas server-side y persistencia en PostgreSQL
 
 ### [CrediYa_Java](https://github.com/Dxnxxl06/CrediYa_Java)
 
-Sistema de gestión de créditos en Java, con el esquema de base de datos versionado en el repositorio.
+Sistema de consola para gestionar préstamos, pagos y reportes, con JDBC, patrón DAO y esquema MySQL versionado.
 
 ![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=D97706)
 ![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=D97706)
@@ -158,12 +157,12 @@ Bot de clima para Telegram que consume una API externa, orquestado como workflow
 </td>
 <td width="50%" valign="top">
 
-### [Ferreteria-app](https://github.com/Dxnxxl06/Ferreteria-app)
+### [parqueadero_JAVA](https://github.com/Dxnxxl06/parqueadero_JAVA)
 
-Aplicación Java de gestión para ferretería con módulo de seguridad.
+Sistema de consola para un parqueadero: ingreso, salida y cobro por hora según el tipo de vehículo.
 
-![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=D97706)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=D97706)
+![Java](https://img.shields.io/badge/Java_17-0D1117?style=flat-square&logo=openjdk&logoColor=D97706)
+![Maven](https://img.shields.io/badge/Maven-0D1117?style=flat-square&logo=apachemaven&logoColor=D97706)
 
 </td>
 </tr>
