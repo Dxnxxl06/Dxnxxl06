@@ -133,5 +133,9 @@ Sistema de consola para un parqueadero: ingreso, salida y cobro por hora según 
 <br>
 
 <p align="center">
+  <img alt="Visitas al perfil" src="https://count.getloli.com/@Dxnxxl06?theme=bully&padding=4&offset=0&align=top&scale=1&pixelated=1&darkmode=auto">
+</p>
+
+<p align="center">
   <a href="mailto:danielplazas1929@gmail.com"><img alt="Escríbeme" src="https://img.shields.io/badge/danielplazas1929@gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=D97706"></a>
 </p>
