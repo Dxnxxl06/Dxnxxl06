@@ -1,19 +1,21 @@
 <h1 align="center">devDaniel</h1>
 
 <p align="center">
-  <b>Backend developer</b> &nbsp;·&nbsp; Java & Spring Boot &nbsp;·&nbsp; .NET & C# &nbsp;·&nbsp; Bucaramanga, Colombia
+  <b>Desarrollador Fullstack</b> &nbsp;·&nbsp; .NET & C# &nbsp;·&nbsp; Java & Spring Boot &nbsp;·&nbsp; Vue & React &nbsp;·&nbsp; Bucaramanga, Colombia
 </p>
 
 <p align="center">
-  <img alt="Abierto a prácticas" src="https://img.shields.io/badge/Abierto_a_pr%C3%A1cticas-D97706?style=for-the-badge&labelColor=0D1117">
+  <img alt="Abierto a oportunidades" src="https://img.shields.io/badge/Abierto_a_oportunidades-D97706?style=for-the-badge&labelColor=0D1117">
   <a href="mailto:danielplazas1929@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=D97706"></a>
+  <a href="https://www.linkedin.com/in/devdann19/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=D97706"></a>
   <a href="https://github.com/Dxnxxl06?tab=repositories"><img alt="Repositorios" src="https://img.shields.io/badge/Repositorios-0D1117?style=for-the-badge&logo=github&logoColor=D97706"></a>
 </p>
 
 <p align="center">
   Construyo APIs y aplicaciones backend en Java&nbsp;17 con Spring&nbsp;Boot y en .NET con C#.<br>
   Trabajo el dominio con DDD: entidades, value objects y servicios con flujo transaccional.<br>
-  También me muevo en el frontend con Vue&nbsp;3 y TypeScript, consumiendo esas mismas APIs.
+  También me muevo en el frontend con Vue&nbsp;3, React y TypeScript, consumiendo esas mismas APIs.<br>
+  Automatizo procesos con n8n y agentes de IA.
 </p>
 
 <br>
